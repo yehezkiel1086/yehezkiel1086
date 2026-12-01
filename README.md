@@ -2,15 +2,15 @@
 
 A Backend / DevSecOps Engineer specializing in microservices and distributed systems. I'm also an Offensive Security & VAPT (Web App, Mobile App and Network Security) Enthusiast. This dual background means I understand vulnerabilities from both sides: as an attacker probing for weaknesses, and as an engineer who has built and deployed the systems being attacked.
 
-Backend & Distributed Systems: I design and build production-ready APIs, microservices, and distributed systems in Go (Gin, Echo, net/http), with Clean Architecture and Hexagonal Architecture patterns. Experience with PostgreSQL, MySQL, SQL Server, and Redis for caching and rate limiting, RabbitMQ and Kafka for event-driven messaging, and gRPC (Protobuf) for service-to-service communication.
+Backend & Distributed Systems: Microservices and distributed systems in Go (Gin, Echo, net/http), with Clean Architecture and Hexagonal Architecture patterns. Experience with PostgreSQL, MySQL, SQL Server, and Redis for caching and rate limiting, RabbitMQ and Kafka for event-driven messaging, and gRPC (Protobuf) for service-to-service communication.
 
 Cloud & DevSecOps: Docker, Kubernetes, GitHub Actions CI/CD, Linux server management, Nginx, and cloud deployments (AWS/VPS) — approached with a security-first mindset toward infrastructure and deployment pipelines.
 
-Security: I conduct vulnerability assessments and penetration testing across web applications, mobile applications and network infrastructure (Nmap, DNS enumeration, zone transfers), perform secure code review and static analysis (Semgrep, SonarQube), and work with detection engineering (Wazuh SIEM, Snort IDS, custom rules), honeypot deployment and analysis (Cowrie, SNARE, Tanner), malware analysis (Ghidra, Binwalk, HexEdit, VirusTotal), and threat intelligence workflows correlating IOCs from honeypot and IDS data.
+Security: Vulnerability Assessments and Penetration Testing across web applications, mobile applications and network infrastructure, secure code review and static analysis (Semgrep, SonarQube), and work with detection engineering (Wazuh SIEM, Snort IDS, custom rules), honeypot deployment and analysis (Cowrie, SNARE, Tanner), malware analysis (Ghidra, Binwalk, HexEdit, VirusTotal), and threat intelligence workflows correlating IOCs from honeypot and IDS data.
 
 AI/ML Integration: Hands-on experience integrating LLMs (LangChain), Computer Vision model inference (YOLO, TensorFlow), and orchestrating AI services within secure backend architectures.
 
-Currently pursuing offensive security (VAPT, exploitation, network reconnaissance), detection engineering, and secure infrastructure work, while continuing to build production backend systems. eJPT & PWPA certified, CRTA & PMPA in progress.
+eJPT & PWPA certified, CRTA & PMPA in progress.
 
 <!--
 Penetration Tester specializing in Offensive Security — web application, network, and mobile application penetration testing. I conduct vulnerability assessments and exploitation across web applications and network infrastructure (manual testing with Burp Suite, Nmap, SQLMap; DNS enumeration, zone transfers; OWASP Top 10 methodology), and I bring a builder's perspective from hands-on experience architecting the backend systems being attacked — so I find vulnerabilities most testers miss and explain them with real root-cause context.
