@@ -1,6 +1,6 @@
 # Hey, I'm Hez!
 
-A Backend / DevOps Engineer who's also comfortable in building fullstack apps. I'm also an Offensive Security & VAPT (Web App, Mobile App and Network Security) Enthusiast. I sometimes also integrate AI/ML and Computer Vision models into the apps I help build.
+A **Software Engineer** specializing in **Backend / DevOps** who's also comfortable in building Fullstack apps (Next.js, Typescript, React Native). I'm also an Offensive Security & VAPT (Web App, Mobile App and Network Security) Enthusiast. I sometimes also integrate AI/ML and Computer Vision models into the apps I help build.
 
 Backend & Distributed Systems: Microservices and distributed systems primarily in Go and Node.js, with Clean Architecture and Hexagonal Architecture patterns. Experience with PostgreSQL, MySQL, SQL Server, and Redis for caching and rate limiting, RabbitMQ and Kafka for event-driven messaging, and gRPC (Protobuf) for service-to-service communication.
 
